@@ -1,0 +1,13 @@
+{
+  "profile": {
+    "name": "Irfan",
+    "subject": "Operating Systems",
+    "goal": "score better"
+  },
+  "weak_topics": {
+    "Deadlocks": {
+      "confidence": "low",
+      "mistakes": []
+    }
+  }
+}
